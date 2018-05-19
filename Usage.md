@@ -28,7 +28,7 @@ Assumes yes for pool selection criteria when multiple pools are present and Pool
 Also stops the script from checking for updates
 Check the script works before using this!
 
-# EXAMPLEs
+# EXAMPLES
 `PS C:\> New-CsRgsAustralianHolidayList.ps1 -ServiceID "service:ApplicationServer:SFBFE01.skype4badmin.com/1987d3c2-4544-489d-bbe3-59f79f530a83" -RGSPrepend "RGS-AU-"`
 
 `PS C:\> New-CsRgsAustralianHolidayList.ps1 `
